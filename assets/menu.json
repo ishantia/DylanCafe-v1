@@ -189,46 +189,53 @@
     "image": "eddible-syrups.webp"
   },
   {
-    "name": "چای سیاه خارجی",
+    "name": "چای سیاه معمولی",
     "description": "چای سیاه دم‌کشیده کلاسیک",
-    "price": 120000,
+    "price": 180000,
     "category": "تی بار",
     "image": "tea-black.webp"
   },
   {
-    "name": "چای سیاه تخصصی ایرانی",
+    "name": "چای تخصصی",
     "description": "",
-    "price": 180000,
+    "price": 220000,
     "category": "تی بار",
     "image": "tea-black.webp"
   },
   {
     "name": "دمنوش سامر",
     "description": "توت فرنگی، به، سیب و هلو",
-    "price": 210000,
+    "price": 240000,
     "category": "تی بار",
     "image": "summer-herbal-tea.webp"
   },
   {
     "name": "دمنوش آداجیو",
     "description": "لوندر، گل گاو زبان و رزماری",
-    "price": 210000,
+    "price": 230000,
     "category": "تی بار",
     "image": "adagio-herbal-tea.webp"
   },
   {
     "name": "دمنوش امبینس",
     "description": "پونه، به لیمو و نعناع",
-    "price": 180000,
+    "price": 220000,
     "category": "تی بار",
     "image": "ambience-herbal-tea.webp"
   },
   {
     "name": "دمنوش کریمسون",
     "description": "کرن بری، چای سرخ، زرشک و پرتقال توسرخ",
-    "price": 220000,
+    "price": 240000,
     "category": "تی بار",
     "image": "crimsom-herbal-tea.webp"
+  },
+  {
+    "name": "دمنوش آبلیوین",
+    "description": "سیب، به و دارچین",
+    "price": 220000,
+    "category": "تی بار",
+    "image": "oblivion-herbal-tea.webp"
   },
   {
     "name": "آیس تی سامر",

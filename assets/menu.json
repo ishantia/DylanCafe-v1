@@ -58,7 +58,7 @@
     {
         "name":  "کاپوچینو",
         "description":  "اسپرسو به همراه 120 میل شیر فوم دار",
-        "price":  285000,
+        "price":  300000,
         "category":  "شیرقهوه با نسبت شیر متوسط",
         "image":  "milk-medium-cappuccino.webp"
     },
@@ -499,7 +499,7 @@
     {
         "name":  "فرایز با سس قارچ",
         "description":  "سیب زمینی سرخ شده بهمراه سس قارچ",
-        "price":  470000,
+        "price":  590000,
         "category":  "غذا",
         "image":  "fries-mushroom.webp"
     },
@@ -564,34 +564,34 @@
         "description":  "ترکیب پرتقال و نارنگی",
         "price":  250000,
         "category":  "آبمیوه طبیعی",
-        "image":  "fallback.svg"
+        "image":  "juice-orange.webp"
     },
     {
         "name":  "جینجر لایم",
         "description":  "شات زنجبیل و لیمو",
         "price":  190000,
         "category":  "آبمیوه طبیعی",
-        "image":  "fallback.svg"
+        "image":  "juice-ginger-lime.webp"
     },
     {
         "name":  "اَمبینت",
         "description":  "ترکیب سیب، هویج و کرفس",
         "price":  250000,
         "category":  "آبمیوه طبیعی",
-        "image":  "fallback.svg"
+        "image":  "juice-ambient.webp"
     },
     {
         "name":  "اونج کافی",
         "description":  "",
         "price":  420000,
         "category":  "ایس کافی بار",
-        "image":  "fallback.svg"
+        "image":  "ice-coffee-orange.webp"
     },
     {
         "name":  "خوراک لوبیا",
         "description":  "",
         "price":  330000,
         "category":  "میان وعده",
-        "image":  "fallback.svg"
+        "image":  "bean-stew.webp"
     }
 ]

@@ -65,7 +65,7 @@
     {
         "name":  "فلت وایت",
         "description":  "اسپرسو به همراه 120 میل شیر فوم دار",
-        "price":  285000,
+        "price":  300000,
         "category":  "شیرقهوه با نسبت شیر متوسط",
         "image":  "milk-medium-flatwhite.webp"
     },
@@ -485,7 +485,7 @@
     {
         "name":  "سوپ روز",
         "description":  "سوپ تازه و گرم روز؛ با ترکیبی متفاوت در هر روز",
-        "price":  310000,
+        "price":  380000,
         "category":  "میان وعده",
         "image":  "soup-of-the-day.webp"
     },
